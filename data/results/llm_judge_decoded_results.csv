@@ -1,0 +1,841 @@
+item_id,target_profile,raw_response,clarity,naturalness,meaning_preservation,profile_appropriateness,overall_preference,parse_error,model,sentence_id,personalized_position,clarity_winner,naturalness_winner,meaning_preservation_winner,profile_appropriateness_winner,overall_preference_winner
+0,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,225,A,personalized,personalized,tie,personalized,personalized
+1,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,47,B,baseline,baseline,tie,baseline,baseline
+2,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,291,B,baseline,baseline,tie,baseline,baseline
+3,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,186,B,baseline,personalized,tie,baseline,baseline
+4,children,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_1.5b,61,A,baseline,personalized,tie,personalized,personalized
+5,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,277,A,personalized,baseline,tie,personalized,personalized
+6,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,20,A,personalized,personalized,tie,personalized,personalized
+7,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,62,B,baseline,baseline,tie,baseline,baseline
+8,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,145,B,baseline,personalized,tie,baseline,baseline
+9,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,340,B,baseline,personalized,tie,baseline,baseline
+10,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,345,B,baseline,baseline,tie,baseline,baseline
+11,english_learner,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_1.5b,295,A,baseline,personalized,tie,personalized,personalized
+12,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,59,B,baseline,personalized,tie,baseline,baseline
+13,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,203,B,baseline,baseline,tie,baseline,baseline
+14,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,198,A,personalized,personalized,tie,personalized,personalized
+15,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,70,A,personalized,personalized,tie,personalized,personalized
+16,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,68,B,baseline,personalized,tie,baseline,baseline
+17,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,150,A,personalized,personalized,tie,personalized,personalized
+18,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,297,A,personalized,baseline,tie,personalized,personalized
+19,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,192,B,baseline,personalized,tie,baseline,baseline
+20,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,128,A,personalized,personalized,tie,personalized,personalized
+21,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,175,A,personalized,personalized,tie,personalized,personalized
+22,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,92,B,baseline,baseline,tie,baseline,baseline
+23,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,143,B,baseline,baseline,tie,baseline,baseline
+24,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,139,A,personalized,baseline,tie,personalized,personalized
+25,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,295,B,baseline,baseline,tie,baseline,baseline
+26,adhd,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_1.5b,45,B,personalized,baseline,tie,baseline,baseline
+27,adhd,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_1.5b,197,B,personalized,baseline,tie,baseline,baseline
+28,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,294,A,personalized,baseline,tie,personalized,personalized
+29,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,250,A,personalized,personalized,tie,personalized,personalized
+30,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,285,A,personalized,personalized,tie,personalized,personalized
+31,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,99,A,personalized,personalized,tie,personalized,personalized
+32,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,120,A,personalized,personalized,tie,personalized,personalized
+33,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,172,A,personalized,baseline,tie,personalized,personalized
+34,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,238,B,baseline,baseline,tie,baseline,baseline
+35,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,338,A,personalized,personalized,tie,personalized,personalized
+36,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,213,A,personalized,baseline,tie,personalized,personalized
+37,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,32,A,personalized,personalized,tie,personalized,personalized
+38,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_1.5b,310,A,personalized,baseline,tie,personalized,personalized
+39,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_1.5b,17,A,personalized,personalized,tie,personalized,personalized
+40,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,188,A,personalized,personalized,tie,personalized,personalized
+41,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,279,B,baseline,baseline,tie,baseline,baseline
+42,children,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""B""
+}",B,B,TIE,A,B,False,smollm2_1.7b,213,B,personalized,personalized,tie,baseline,personalized
+43,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,296,B,baseline,personalized,tie,baseline,baseline
+44,children,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""B""
+}",B,B,TIE,A,B,False,smollm2_1.7b,236,B,personalized,personalized,tie,baseline,personalized
+45,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,200,B,baseline,personalized,tie,baseline,baseline
+46,children,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""B""
+}",B,B,TIE,A,B,False,smollm2_1.7b,168,B,personalized,personalized,tie,baseline,personalized
+47,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,171,B,baseline,personalized,tie,baseline,baseline
+48,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,225,A,personalized,personalized,tie,personalized,personalized
+49,children,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""B""
+}",B,B,TIE,A,B,False,smollm2_1.7b,177,B,personalized,personalized,tie,baseline,personalized
+50,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,338,B,baseline,baseline,tie,baseline,baseline
+51,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,228,B,baseline,baseline,tie,baseline,baseline
+52,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,170,B,baseline,personalized,tie,baseline,baseline
+53,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,204,A,personalized,personalized,tie,personalized,personalized
+54,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,276,A,personalized,personalized,tie,personalized,personalized
+55,english_learner,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,smollm2_1.7b,219,A,baseline,personalized,tie,personalized,personalized
+56,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,85,B,baseline,baseline,tie,baseline,baseline
+57,english_learner,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,smollm2_1.7b,324,A,baseline,personalized,tie,personalized,personalized
+58,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,66,B,baseline,personalized,tie,baseline,baseline
+59,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,299,B,baseline,personalized,tie,baseline,baseline
+60,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,187,A,personalized,baseline,tie,personalized,personalized
+61,adhd,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,smollm2_1.7b,203,A,baseline,personalized,tie,personalized,personalized
+62,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,190,A,personalized,baseline,tie,personalized,personalized
+63,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,92,A,personalized,personalized,tie,personalized,personalized
+64,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,151,A,personalized,personalized,tie,personalized,personalized
+65,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,65,A,personalized,baseline,tie,personalized,personalized
+66,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,328,B,baseline,personalized,tie,baseline,baseline
+67,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,41,B,baseline,baseline,tie,baseline,baseline
+68,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,286,B,baseline,baseline,tie,baseline,baseline
+69,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,smollm2_1.7b,291,B,baseline,personalized,tie,baseline,baseline
+70,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,316,B,baseline,baseline,tie,baseline,baseline
+71,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,191,A,personalized,personalized,tie,personalized,personalized
+72,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,200,A,personalized,personalized,tie,personalized,personalized
+73,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,167,B,baseline,baseline,tie,baseline,baseline
+74,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,278,A,personalized,personalized,tie,personalized,personalized
+75,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,95,B,baseline,baseline,tie,baseline,baseline
+76,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,351,A,personalized,personalized,tie,personalized,personalized
+77,domain_expert,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,B,TIE,A,A,False,smollm2_1.7b,31,B,personalized,personalized,tie,baseline,baseline
+78,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,44,B,baseline,baseline,tie,baseline,baseline
+79,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,smollm2_1.7b,252,B,baseline,baseline,tie,baseline,baseline
+80,children,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""B""
+}",B,A,TIE,A,B,False,qwen_3b,259,A,baseline,personalized,tie,personalized,baseline
+81,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,159,B,baseline,personalized,tie,baseline,baseline
+82,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,126,A,personalized,personalized,tie,personalized,personalized
+83,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,248,A,personalized,personalized,tie,personalized,personalized
+84,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,336,B,baseline,baseline,tie,baseline,baseline
+85,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,302,B,baseline,personalized,tie,baseline,baseline
+86,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,41,A,personalized,personalized,tie,personalized,personalized
+87,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,265,A,personalized,personalized,tie,personalized,personalized
+88,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,131,B,baseline,baseline,tie,baseline,baseline
+89,children,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,199,B,baseline,baseline,tie,baseline,baseline
+90,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,148,B,baseline,baseline,tie,baseline,baseline
+91,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,251,A,personalized,personalized,tie,personalized,personalized
+92,english_learner,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_3b,140,A,baseline,personalized,tie,personalized,personalized
+93,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,177,B,baseline,baseline,tie,baseline,baseline
+94,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,31,B,baseline,baseline,tie,baseline,baseline
+95,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,317,B,baseline,baseline,tie,baseline,baseline
+96,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,233,A,personalized,personalized,tie,personalized,personalized
+97,english_learner,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_3b,62,A,baseline,personalized,tie,personalized,personalized
+98,english_learner,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,299,A,personalized,personalized,tie,personalized,personalized
+99,english_learner,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_3b,146,A,baseline,personalized,tie,personalized,personalized
+100,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,84,B,baseline,baseline,tie,baseline,baseline
+101,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,238,A,personalized,baseline,tie,personalized,personalized
+102,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,304,A,personalized,personalized,tie,personalized,personalized
+103,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,201,A,personalized,personalized,tie,personalized,personalized
+104,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,327,B,baseline,baseline,tie,baseline,baseline
+105,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,71,A,personalized,personalized,tie,personalized,personalized
+106,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,188,B,baseline,personalized,tie,baseline,baseline
+107,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,133,B,baseline,baseline,tie,baseline,baseline
+108,adhd,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,301,B,baseline,baseline,tie,baseline,baseline
+109,adhd,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""B""
+}",B,B,TIE,A,B,False,qwen_3b,168,A,baseline,baseline,tie,personalized,baseline
+110,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,321,A,personalized,baseline,tie,personalized,personalized
+111,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,49,B,baseline,personalized,tie,baseline,baseline
+112,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,135,A,personalized,baseline,tie,personalized,personalized
+113,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,111,B,baseline,personalized,tie,baseline,baseline
+114,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,180,A,personalized,personalized,tie,personalized,personalized
+115,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,134,A,personalized,personalized,tie,personalized,personalized
+116,domain_expert,"{
+  ""clarity"": ""B"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",B,A,TIE,A,A,False,qwen_3b,222,B,personalized,baseline,tie,baseline,baseline
+117,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""B"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,B,TIE,A,A,False,qwen_3b,65,A,personalized,baseline,tie,personalized,personalized
+118,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,41,A,personalized,personalized,tie,personalized,personalized
+119,domain_expert,"{
+  ""clarity"": ""A"",
+  ""naturalness"": ""A"",
+  ""meaning_preservation"": ""TIE"",
+  ""profile_appropriateness"": ""A"",
+  ""overall_preference"": ""A""
+}",A,A,TIE,A,A,False,qwen_3b,264,B,baseline,baseline,tie,baseline,baseline

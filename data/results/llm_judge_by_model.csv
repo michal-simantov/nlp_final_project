@@ -1,0 +1,16 @@
+model,metric,personalized,baseline,tie
+qwen_1.5b,clarity,57.5,42.5,0.0
+qwen_1.5b,naturalness,55.0,45.0,0.0
+qwen_1.5b,meaning_preservation,0.0,0.0,100.0
+qwen_1.5b,profile_appropriateness,57.5,42.5,0.0
+qwen_1.5b,overall_preference,57.5,42.5,0.0
+smollm2_1.7b,clarity,45.0,55.0,0.0
+smollm2_1.7b,naturalness,65.0,35.0,0.0
+smollm2_1.7b,meaning_preservation,0.0,0.0,100.0
+smollm2_1.7b,profile_appropriateness,40.0,60.0,0.0
+smollm2_1.7b,overall_preference,50.0,50.0,0.0
+qwen_3b,clarity,45.0,55.0,0.0
+qwen_3b,naturalness,55.0,45.0,0.0
+qwen_3b,meaning_preservation,0.0,0.0,100.0
+qwen_3b,profile_appropriateness,55.0,45.0,0.0
+qwen_3b,overall_preference,50.0,50.0,0.0

@@ -1,0 +1,6 @@
+metric,personalized,baseline,tie
+clarity,49.2,50.8,0.0
+naturalness,58.3,41.7,0.0
+meaning_preservation,0.0,0.0,100.0
+profile_appropriateness,50.8,49.2,0.0
+overall_preference,52.5,47.5,0.0
